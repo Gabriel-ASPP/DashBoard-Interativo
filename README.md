@@ -2,6 +2,13 @@
 
 Projeto de análise e visualização interativa de dados educacionais, desenvolvido com Python, Pandas e Streamlit.
 
+Alunos:
+Gabriel Augusto Silva Pinho Pereira
+Matheus Lima
+
+Instutuição: 
+Cesupa
+
 ---
 
 ## 1. Escolha do dataset
